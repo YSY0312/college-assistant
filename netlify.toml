@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  environment = { NODE_VERSION = "20" }
+
+[dev]
+  port = 8888

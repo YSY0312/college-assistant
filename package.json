@@ -1,0 +1,12 @@
+{
+  "name": "college-life-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "大学生活规划助手 - 基于智谱 GLM-4-Flash",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^27.23.0"
+  }
+}
